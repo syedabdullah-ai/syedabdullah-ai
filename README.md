@@ -1,5 +1,3 @@
-<h1 align="center">Hi 👋, I'm Syed Muhammad Abdullah</h1>
-
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=36&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&height=60&lines=AI+Engineer;MERN+Stack+Developer;Machine+Learning+Enthusiast;Generative+AI+Developer" alt="Typing SVG" />
 </h1>
@@ -70,5 +68,5 @@
 <h3 align="center">GitHub Analytics</h3>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=syedabdullah-ai&border_radius=10" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=syed-muhammad-abdullah264&border_radius=10" alt="GitHub Streak" />
 </p>
