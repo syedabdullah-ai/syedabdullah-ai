@@ -4,14 +4,6 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=36&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&height=60&lines=AI+Engineer;MERN+Stack+Developer;Machine+Learning+Enthusiast;Generative+AI+Developer" alt="Typing SVG" />
 </h1>
 
-<p align="center">
-  <img
-    src="https://cdn.dribbble.com/userupload/42296199/file/original-bc5a0fa49ec0a6548158f31b341ed2df.gif"
-    width="100%"
-    alt="Animated Developer Banner"
-  />
-</p>
-
 <h3 align="center">
   AI Engineer | MERN Stack Developer | Machine Learning | Generative AI | AI Automation
 </h3>
