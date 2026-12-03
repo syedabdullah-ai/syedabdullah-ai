@@ -68,5 +68,5 @@
 <h3 align="center">GitHub Analytics</h3>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=syed-muhammad-abdullah264&border_radius=10" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=syedabdullah-ai&border_radius=10" alt="GitHub Streak" />
 </p>
