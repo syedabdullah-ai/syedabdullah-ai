@@ -1,72 +1,66 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=36&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&height=60&lines=AI+Engineer;MERN+Stack+Developer;Machine+Learning+Enthusiast;Generative+AI+Developer" alt="Typing SVG" />
-</h1>
-
-<h3 align="center">
-  AI Engineer | MERN Stack Developer | Machine Learning | Generative AI | AI Automation
-</h3>
+<h1 align="center">Syed Muhammad Abdullah</h1>
+<p align="center"><strong>AI &amp; Data Science · Python · Full-Stack Development</strong></p>
 
 <p align="center">
-  Hi, I'm <b>Syed Muhammad Abdullah</b>. I'm an AI & Data Science enthusiast focused on building intelligent applications, machine learning models, AI-powered solutions, and modern web applications.
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&pause=1300&color=38BDF8&center=true&vCenter=true&width=600&height=45&lines=Building+with+Python+and+AI;Machine+Learning+%26+Data+Science;Practical+Web+Applications" alt="Building with Python, artificial intelligence and data science" />
 </p>
 
+<p align="center">Karachi, Pakistan · <strong>AbdullahCodeX</strong></p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/syed-muhammad-abdullah-69041938a/"><b>LinkedIn</b></a>
-  |
-  <a href="https://github.com/syed-muhammad-abdullah264"><b>GitHub</b></a>
+  <a href="https://www.linkedin.com/in/syed-muhammad-abdullah-69041938a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="mailto:s.abdullahkhan2008@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/syedabdullah-ai?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </p>
 
 ---
 
-<h3 align="center">Technical Skills</h3>
+## About
 
-<div align="center">
+I'm an AI and data science enthusiast who enjoys turning real-world problems into practical software. I work with Python, machine learning, computer vision and modern web technologies, and I build interfaces that make technical solutions easier to use.
 
-  <h4>Programming & Web Development</h4>
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,react,bootstrap,tailwind,materialui,firebase" />
+**Current focus:** Applied AI, data analysis, intelligent automation, model evaluation and end-to-end applications.
 
-  <h4>Data Science & Machine Learning</h4>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow" />
+## Featured work
 
-  <h4>Deep Learning & Generative AI</h4>
-  <img src="https://skillicons.dev/icons?i=tensorflow" />
-  <br/>
-  <img src="https://img.shields.io/badge/ANN-Neural%20Networks-38BDF8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CNN-Deep%20Learning-38BDF8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/YOLO11-Object%20Detection-38BDF8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-Framework-38BDF8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-Generative%20AI-38BDF8?style=for-the-badge" />
+| Project | What it demonstrates | Explore |
+| :--- | :--- | :--- |
+| **PowerPilot AI** | A Karachi load-shedding planner that prioritizes household tasks within battery limits. In a simulated four-hour outage, adaptive scheduling completed **6/6 tasks** versus **4/6** with fixed scheduling, using 420 Wh versus 510 Wh of backup energy. | [Source](https://github.com/syedabdullah-ai/PowerPilot) · [Live demo](https://powerpilot-ai-karachi.netlify.app/) |
+| **AI Data Analysis Assistant** | A general-purpose CSV dashboard with natural-language Q&A, Pandas-based calculations, interactive visualizations and insight generation using Groq. | [Source](https://github.com/syedabdullah-ai/AI-Hackathon) |
+| **Package Detection with YOLO11** | A computer vision workflow for package detection. The notebook records **0.851 mAP@0.50:0.95** on 240 validation images, with data credited to [Roboflow](https://universe.roboflow.com/roboflow-ngkro/package-detection-e1ssd/dataset/4). | [Notebook](https://github.com/syedabdullah-ai/Python-Assignment/blob/main/Package_Detection_CNN/Package_Detection_CNN.ipynb) |
+| **Bano Qabil Educational Website** | A responsive React application with course and campus listings, registration and Firebase authentication. | [Source](https://github.com/syedabdullah-ai/BanoQabil-Website-Project) |
 
-  <h4>Tools & Automation</h4>
-  <img src="https://skillicons.dev/icons?i=git,github" />
-  <br/>
-  <img src="https://img.shields.io/badge/Streamlit-Data%20Apps-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gradio-ML%20Demos-F97316?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/n8n-AI%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Sheets-Productivity-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+PowerPilot's figures are from the repository's simulated demo, not measured household electricity or bill savings.
 
-</div>
+## Technical toolkit
+
+**AI &amp; data science**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow&theme=dark" alt="Python, scikit-learn and TensorFlow" />
+</p>
+
+Python · NumPy · Pandas · Matplotlib · Seaborn · Scikit-learn · TensorFlow · ANN/CNN · YOLO · Model evaluation
+
+**Web &amp; application development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,firebase&theme=dark" alt="JavaScript, HTML, CSS, React, Tailwind CSS and Firebase" />
+</p>
+
+JavaScript · React · Tailwind CSS · FastAPI · REST APIs · Firebase · Streamlit · Gradio
+
+**Generative AI &amp; automation**
+
+LangChain · RAG · LLM integrations · Groq · n8n · Google Sheets · Git/GitHub
+
+## Highlights
+
+- **Saylani Hackathon winner (2026):** earlier solo hackathon achievement.
+- **CodeStorm Karachi (December 2026):** built the PowerPilot AI project.
+- Continuing to learn through practical projects, experiments and hands-on development.
 
 ---
 
-<h3 align="center">Let's Connect</h3>
-
-<p align="center">
-  <a href="mailto:s.abdullahkhan2008@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/syed-muhammad-abdullah-69041938a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/syed-muhammad-abdullah264" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<h3 align="center">GitHub Analytics</h3>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=syedabdullah-ai&border_radius=10" alt="GitHub Streak" />
-</p>
+<p align="center"><strong>Open to learning, collaboration and opportunities in AI, data science and software development.</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/syed-muhammad-abdullah-69041938a/">Let's connect on LinkedIn</a></p>
