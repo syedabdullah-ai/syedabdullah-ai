@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/syed-muhammad-abdullah-69041938a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <a href="mailto:s.abdullahkhan2008@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://abdullahcodex.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-0B6045?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/syedabdullah-ai?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </p>
 
@@ -26,9 +27,9 @@ I'm an AI and data science enthusiast who enjoys turning real-world problems int
 | Project | What it demonstrates | Explore |
 | :--- | :--- | :--- |
 | **PowerPilot AI** | A Karachi load-shedding planner that prioritizes household tasks within battery limits. In a simulated four-hour outage, adaptive scheduling completed **6/6 tasks** versus **4/6** with fixed scheduling, using 420 Wh versus 510 Wh of backup energy. | [Source](https://github.com/syedabdullah-ai/PowerPilot) · [Live demo](https://powerpilot-ai-karachi.netlify.app/) |
-| **AI Data Analysis Assistant** | A general-purpose CSV dashboard with natural-language Q&A, Pandas-based calculations, interactive visualizations and insight generation using Groq. | [Source](https://github.com/syedabdullah-ai/AI-Hackathon) |
+| **AI Data Analysis Assistant** | A general-purpose CSV dashboard with natural-language Q&A, Pandas-based calculations, interactive visualizations and insight generation using Groq. | [Source](https://github.com/syedabdullah-ai/AI-Hackathon) · [Live app](https://sailaniaihackathon2026.streamlit.app/) |
 | **Package Detection with YOLO11** | A computer vision workflow for package detection. The notebook records **0.851 mAP@0.50:0.95** on 240 validation images, with data credited to [Roboflow](https://universe.roboflow.com/roboflow-ngkro/package-detection-e1ssd/dataset/4). | [Notebook](https://github.com/syedabdullah-ai/Python-Assignment/blob/main/Package_Detection_CNN/Package_Detection_CNN.ipynb) |
-| **Bano Qabil Educational Website** | A responsive React application with course and campus listings, registration and Firebase authentication. | [Source](https://github.com/syedabdullah-ai/BanoQabil-Website-Project) |
+| **Bano Qabil Educational Website** | An unofficial educational React demo with course and campus listings, registration, Firebase authentication and an interactive course guide. | [Source](https://github.com/syedabdullah-ai/BanoQabil-Website-Project) · [Live demo](https://banoqabil-website.netlify.app/) |
 
 PowerPilot's figures are from the repository's simulated demo, not measured household electricity or bill savings.
 
