@@ -30,6 +30,7 @@ I'm an AI and data science enthusiast who enjoys turning real-world problems int
 | **AI Data Analysis Assistant** | A general-purpose CSV dashboard with natural-language Q&A, Pandas-based calculations, interactive visualizations and insight generation using Groq. | [Source](https://github.com/syedabdullah-ai/AI-Hackathon) · [Live app](https://sailaniaihackathon2026.streamlit.app/) |
 | **Package Detection with YOLO11** | A computer vision workflow for package detection. The notebook records **0.851 mAP@0.50:0.95** on 240 validation images, with data credited to [Roboflow](https://universe.roboflow.com/roboflow-ngkro/package-detection-e1ssd/dataset/4). | [Notebook](https://github.com/syedabdullah-ai/Python-Assignment/blob/main/Package_Detection_CNN/Package_Detection_CNN.ipynb) |
 | **Bano Qabil Educational Website** | An unofficial educational React demo with course and campus listings, registration, Firebase authentication and an interactive course guide. | [Source](https://github.com/syedabdullah-ai/BanoQabil-Website-Project) · [Live demo](https://banoqabil-website.netlify.app/) |
+| **WhatsApp Restaurant Automation** | An n8n workflow prototype with Groq, conversation memory, Google Sheets menu and FAQ lookup, pending-order registration, and WhatsApp webhook replies. | [Workflow and setup](https://github.com/syedabdullah-ai/WhatsApp-Restaurant-Automation) |
 
 PowerPilot's figures are from the repository's simulated demo, not measured household electricity or bill savings.
 
