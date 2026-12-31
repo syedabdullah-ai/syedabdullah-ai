@@ -5,12 +5,12 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&pause=1300&color=38BDF8&center=true&vCenter=true&width=600&height=45&lines=Building+with+Python+and+AI;Machine+Learning+%26+Data+Science;Practical+Web+Applications" alt="Building with Python, artificial intelligence and data science" />
 </p>
 
-<p align="center">Karachi, Pakistan · <strong>AbdullahCodeX</strong></p>
+<p align="center">Karachi, Pakistan</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/syed-muhammad-abdullah-69041938a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <a href="mailto:s.abdullahkhan2008@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://abdullahcodex.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-0B6045?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://syed-muhammad-abdullah.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-0B6045?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/syedabdullah-ai?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </p>
 
@@ -22,17 +22,70 @@ I'm an AI and data science enthusiast who enjoys turning real-world problems int
 
 **Current focus:** Applied AI, data analysis, intelligent automation, model evaluation and end-to-end applications.
 
-## Featured work
+## Featured projects
 
-| Project | What it demonstrates | Explore |
-| :--- | :--- | :--- |
-| **PowerPilot AI** | A Karachi load-shedding planner that prioritizes household tasks within battery limits. In a simulated four-hour outage, adaptive scheduling completed **6/6 tasks** versus **4/6** with fixed scheduling, using 420 Wh versus 510 Wh of backup energy. | [Source](https://github.com/syedabdullah-ai/PowerPilot) · [Live demo](https://powerpilot-ai-karachi.netlify.app/) |
-| **AI Data Analysis Assistant** | A general-purpose CSV dashboard with natural-language Q&A, Pandas-based calculations, interactive visualizations and insight generation using Groq. | [Source](https://github.com/syedabdullah-ai/AI-Hackathon) · [Live app](https://sailaniaihackathon2026.streamlit.app/) |
-| **Package Detection with YOLO11** | A computer vision workflow for package detection. The notebook records **0.851 mAP@0.50:0.95** on 240 validation images, with data credited to [Roboflow](https://universe.roboflow.com/roboflow-ngkro/package-detection-e1ssd/dataset/4). | [Notebook](https://github.com/syedabdullah-ai/Python-Assignment/blob/main/Package_Detection_CNN/Package_Detection_CNN.ipynb) |
-| **Bano Qabil Educational Website** | An unofficial educational React demo with course and campus listings, registration, Firebase authentication and an interactive course guide. | [Source](https://github.com/syedabdullah-ai/BanoQabil-Website-Project) · [Live demo](https://banoqabil-website.netlify.app/) |
-| **WhatsApp Restaurant Automation** | An n8n workflow prototype with Groq, conversation memory, Google Sheets menu and FAQ lookup, pending-order registration, and WhatsApp webhook replies. | [Workflow and setup](https://github.com/syedabdullah-ai/WhatsApp-Restaurant-Automation) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/powerpilot"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/powerpilot-preview.svg" width="100%" alt="Actual PowerPilot dashboard with sample household data" /></a><br />
+      <strong>PowerPilot AI</strong><br />
+      <sub>energy planning · React · Python</sub>
+      <p>Adaptive scheduling prioritizes household tasks within limited UPS backup. Simulated comparison: 6/6 vs 4/6 tasks completed; 420 Wh vs 510 Wh backup used.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/powerpilot">Project overview</a> · <a href="https://github.com/syedabdullah-ai/PowerPilot">Source</a> · <a href="https://powerpilot-ai-karachi.netlify.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/data-assistant"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/ai-data-analysis-assistant.png" width="100%" alt="Actual AI Data Analysis Assistant dashboard" /></a><br />
+      <strong>AI Data Analysis Assistant</strong><br />
+      <sub>Python · Pandas · Groq · Streamlit</sub>
+      <p>CSV exploration, natural-language Q&A, interactive charts and data insights.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/data-assistant">Project overview</a> · <a href="https://github.com/syedabdullah-ai/AI-Hackathon">Source</a> · <a href="https://sailaniaihackathon2026.streamlit.app/">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/package-detection"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/package-detection-studio.svg" width="100%" alt="Actual package detector UI with synthetic damaged carton" /></a><br />
+      <strong>Package Detection Studio</strong><br />
+      <sub>YOLO11 · Computer vision · Streamlit</sub>
+      <p>Package detection with annotated outputs. Historical notebook validation: 0.851 mAP@0.50:0.95 on 240 images.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/package-detection">Project overview</a> · <a href="https://github.com/syedabdullah-ai/Python-Assignment/tree/main/Package_Detection_CNN">Source</a> · <a href="https://packagesdetection.streamlit.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/plate-studio"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/plate-studio-preview.svg" width="100%" alt="Actual plate detection UI with fictional test plate" /></a><br />
+      <strong>Plate Studio</strong><br />
+      <sub>YOLO · Image and short video · CSV</sub>
+      <p>Educational license plate detection lab with annotated results and session-based detection logs.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/plate-studio">Project overview</a> · <a href="https://github.com/syedabdullah-ai/number_plate">Source</a> · <a href="https://numberplatedetect.streamlit.app/">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://banoqabil-website.netlify.app/"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/bano-qabil.png" width="100%" alt="Actual unofficial Bano Qabil website interface" /></a><br />
+      <strong>Bano Qabil Educational Website</strong><br />
+      <sub>React · Firebase</sub>
+      <p>Unofficial educational demo featuring fictional courses, campuses and sample registration.</p>
+      <a href="https://banoqabil-website.netlify.app/">Live demo</a> · <a href="https://github.com/syedabdullah-ai/BanoQabil-Website-Project">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/restaurant-automation"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/restaurant-automation-workflow.svg" width="100%" alt="Illustrated eleven-node restaurant automation workflow" /></a><br />
+      <strong>WhatsApp Restaurant Automation</strong><br />
+      <sub>n8n · Groq · Google Sheets</sub>
+      <p>Prototype for menu and FAQ lookup, pending orders and WhatsApp reply workflows.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/restaurant-automation">Project overview</a> · <a href="https://github.com/syedabdullah-ai/WhatsApp-Restaurant-Automation">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/hcm-lite"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/hcm-lite-preview.svg" width="100%" alt="Illustrated fictional HR management workflow" /></a><br />
+      <strong>HCM Lite</strong><br />
+      <sub>HR management · Role-based access</sub>
+      <p>Private attendance and HR project, showcased through a fictional interactive walkthrough.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/hcm-lite">Project overview</a>
+    </td>
+    <td width="50%" valign="top"><strong>More projects</strong><p>Explore my other coursework, data science experiments and web applications.</p><a href="https://github.com/syedabdullah-ai?tab=repositories">Browse all repositories</a> · <a href="https://syed-muhammad-abdullah.netlify.app/work">Portfolio projects</a></td>
+  </tr>
+</table>
 
-PowerPilot's figures are from the repository's simulated demo, not measured household electricity or bill savings.
+PowerPilot figures are from a simulated demo, not measured household electricity or bill savings. Package Detection validation is object-detection mAP, not a general accuracy claim. The HCM walkthrough and automation workflow use fictional or illustrative content, not private records.
 
 ## Technical toolkit
 
