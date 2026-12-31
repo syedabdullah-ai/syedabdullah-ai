@@ -81,11 +81,19 @@ I'm an AI and data science enthusiast who enjoys turning real-world problems int
       <p>Private attendance and HR project, showcased through a fictional interactive walkthrough.</p>
       <a href="https://syed-muhammad-abdullah.netlify.app/hcm-lite">Project overview</a>
     </td>
-    <td width="50%" valign="top"><strong>More projects</strong><p>Explore my other coursework, data science experiments and web applications.</p><a href="https://github.com/syedabdullah-ai?tab=repositories">Browse all repositories</a> · <a href="https://syed-muhammad-abdullah.netlify.app/work">Portfolio projects</a></td>
+    <td width="50%" valign="top">
+      <a href="https://syed-muhammad-abdullah.netlify.app/psx-equity-atlas"><img src="https://syed-muhammad-abdullah.netlify.app/assets/images/psx-equity-atlas-preview.svg" width="100%" alt="Illustrative Equity Atlas candlestick chart drawn from actual generated demo data" /></a><br />
+      <strong>PSX / Equity Atlas</strong><br />
+      <sub>Python · Pandas · Streamlit · Plotly</sub>
+      <p>Interactive financial data dashboard with session charts, custom ranges, return and drawdown analysis, and CSV export. Public data is fictional, not live market quotes.</p>
+      <a href="https://syed-muhammad-abdullah.netlify.app/psx-equity-atlas">Project overview</a> · <a href="https://github.com/syedabdullah-ai/PSX">Source</a> · <a href="https://psx-equity-atlas.streamlit.app/">Live demo</a>
+    </td>
   </tr>
 </table>
 
-PowerPilot figures are from a simulated demo, not measured household electricity or bill savings. Package Detection validation is object-detection mAP, not a general accuracy claim. The HCM walkthrough and automation workflow use fictional or illustrative content, not private records.
+[Browse all repositories](https://github.com/syedabdullah-ai?tab=repositories) · [Portfolio projects](https://syed-muhammad-abdullah.netlify.app/work)
+
+PowerPilot figures are from a simulated demo, not measured household electricity or bill savings. Package Detection validation is object-detection mAP, not a general accuracy claim. The HCM walkthrough and automation workflow use fictional or illustrative content, not private records. Equity Atlas public demo uses generated fictional equity data, not a market feed.
 
 ## Technical toolkit
 
