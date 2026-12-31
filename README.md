@@ -89,6 +89,15 @@ I'm an AI and data science enthusiast who enjoys turning real-world problems int
       <a href="https://syed-muhammad-abdullah.netlify.app/psx-equity-atlas">Project overview</a> · <a href="https://github.com/syedabdullah-ai/PSX">Source</a> · <a href="https://psx-equity-atlas.streamlit.app/">Live demo</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://syedabdullah-ai.github.io/DawaLens/"><img src="assets/dawalens-preview.svg" width="50%" alt="Illustration of the DawaLens label-library interface" /></a><br />
+      <strong>DawaLens</strong><br />
+      <sub>Python · Information retrieval · OCR · Whisper</sub>
+      <p>Educational product-label catalogue with English and Urdu name search, exact-code lookup, on-device image OCR and voice transcription. No medical advice or current regulatory verification.</p>
+      <a href="https://github.com/syedabdullah-ai/DawaLens">Source</a> · <a href="https://syedabdullah-ai.github.io/DawaLens/">Live app</a>
+    </td>
+  </tr>
 </table>
 
 [Browse all repositories](https://github.com/syedabdullah-ai?tab=repositories) · [Portfolio projects](https://syed-muhammad-abdullah.netlify.app/work)
@@ -115,7 +124,7 @@ JavaScript · React · Tailwind CSS · FastAPI · REST APIs · Firebase · Strea
 
 **Generative AI &amp; automation**
 
-LangChain · RAG · LLM integrations · Groq · n8n · Google Sheets · Git/GitHub
+LangChain · LangGraph · RAG · LLM integrations · Groq · n8n · Google Sheets · Git/GitHub
 
 ## Highlights
 
